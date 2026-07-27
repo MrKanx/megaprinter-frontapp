@@ -1,18 +1,19 @@
 <script setup lang="ts">
-// EAT - Gastronomía & Alimentación Corporativa
+// SERUM - Dermo-Cosmética de Alta Absorción & Medicina Estética
+// SERUMDERM S.A.S.
 </script>
 
 <template>
   <div class="smooth-scroll-wrapper">
     <!-- HERO SECTION MODERNO -->
     <section class="hero">
-      <div class="hero-bg" style="background-image: url('/images/corporate_hero.png');"></div>
+      <div class="hero-bg" style="background-image: url('/images/serum_hero_bg.png');"></div>
       <div class="hero-overlay"></div>
       
       <nav class="nav">
         <div class="logo">
-          <span class="logo-symbol">EAT</span>
-          <span class="logo-tag">CORPORATIVO</span>
+          <span class="logo-symbol">SERUM</span>
+          <span class="logo-tag">DERMO-COSMÉTICA</span>
         </div>
         <a href="#contacto" class="btn-contact">Información & Contacto</a>
       </nav>
@@ -20,34 +21,34 @@
       <div class="hero-content">
         <div class="badge-pill">
           <span class="pulse-dot"></span>
-          INGENIERÍA DE BIENESTAR ALIMENTARIO &bull; MÉTODO EAT
+          ALTA CONCENTRACIÓN DE INGREDIENTES ACTIVOS &bull; RÁPIDA ABSORCIÓN
         </div>
 
         <div class="title-container">
           <h1 class="display-title">
-            EAT <span class="gradient-text">CORPORATIVO</span>
+            SERUM <span class="gradient-text">DERM</span>
           </h1>
         </div>
 
         <p class="hero-subtitle">
-          Alimentación a gran escala para empresas con criterio científico, menú adaptativo estilo buffet de 4 tiempos y sazón real de hogar. Diseñado para equipos de 15 o más colaboradores.
+          Producto cosmético de textura ligera y rápida absorción que contiene una alta concentración de ingredientes activos. Penetra en las capas más profundas de la piel para tratar problemas específicos como arrugas, manchas o deshidratación.
         </p>
 
         <!-- KPI METRICS INFORMATIVOS -->
         <div class="hero-kpis">
           <div class="kpi-item">
-            <span class="kpi-num">98%</span>
-            <span class="kpi-txt">Satisfacción Auditada</span>
+            <span class="kpi-num">95%+</span>
+            <span class="kpi-txt">Concentración de Activos</span>
           </div>
           <div class="kpi-sep"></div>
           <div class="kpi-item">
-            <span class="kpi-num">0%</span>
-            <span class="kpi-txt">Ausentismo por Malestar</span>
+            <span class="kpi-num">&lt; 30s</span>
+            <span class="kpi-txt">Absorción Profunda</span>
           </div>
           <div class="kpi-sep"></div>
           <div class="kpi-item">
-            <span class="kpi-num">-35%</span>
-            <span class="kpi-txt">Desperdicio de Comida</span>
+            <span class="kpi-num">3 en 1</span>
+            <span class="kpi-txt">Arrugas, Manchas e Hidratación</span>
           </div>
         </div>
       </div>
@@ -61,30 +62,30 @@
     <!-- MARQUEE DE MODERNA CINTA -->
     <div class="marquee-container">
       <div class="marquee">
-        <span>EAT CORPORATE FOOD FLOW &mdash; MAPEO DE PERFIL BIOLÓGICO Y ALERGIAS &mdash; MENÚ BUFFET ADAPTATIVO 4 TIEMPOS &mdash; CONTROL LOGÍSTICO TÉRMICO &mdash; DESPERDICIO CERO &mdash; 98% SATISFACCIÓN EN AUDITORÍAS &mdash; </span>
-        <span>EAT CORPORATE FOOD FLOW &mdash; MAPEO DE PERFIL BIOLÓGICO Y ALERGIAS &mdash; MENÚ BUFFET ADAPTATIVO 4 TIEMPOS &mdash; CONTROL LOGÍSTICO TÉRMICO &mdash; DESPERDICIO CERO &mdash; 98% SATISFACCIÓN EN AUDITORÍAS &mdash; </span>
+        <span>SERUM DERMO-COSMÉTICA &mdash; ALTA CONCENTRACIÓN DE INGREDIENTES ACTIVOS &mdash; TEXTURA LIGERA Y RÁPIDA ABSORCIÓN &mdash; PENETRACIÓN DÉRMICA PROFUNDA &mdash; TRATAMIENTO DE ARRUGAS, MANCHAS E HIDRATACIÓN &mdash; CONSULTA Y TRATAMIENTO MÉDICO-ESTÉTICO &mdash; SERUMDERM S.A.S. &mdash; </span>
+        <span>SERUM DERMO-COSMÉTICA &mdash; ALTA CONCENTRACIÓN DE INGREDIENTES ACTIVOS &mdash; TEXTURA LIGERA Y RÁPIDA ABSORCIÓN &mdash; PENETRACIÓN DÉRMICA PROFUNDA &mdash; TRATAMIENTO DE ARRUGAS, MANCHAS E HIDRATACIÓN &mdash; CONSULTA Y TRATAMIENTO MÉDICO-ESTÉTICO &mdash; SERUMDERM S.A.S. &mdash; </span>
       </div>
     </div>
 
-    <!-- PORTFOLIO / GALLERY (PROPUESTA METODOLÓGICA EAT) -->
+    <!-- PORTFOLIO / GALLERY (PROPUESTA METODOLÓGICA SERUM) -->
     <section class="gallery">
       <div class="gallery-header">
         <div>
-          <span class="section-tag">METODOLOGÍA DE ALTO RENDIMIENTO</span>
+          <span class="section-tag">CIENCIA DÉRMICA & TRATAMIENTO ESTÉTICO</span>
           <h2 class="section-title">NUESTRA <span class="gradient-text">PROPUESTA</span></h2>
         </div>
-        <p class="section-desc">Transformamos el almuerzo corporativo de un gasto logístico tolerable a una herramienta estratégica que potencia la salud, la motivación y la productividad del equipo.</p>
+        <p class="section-desc">Combinamos biotecnología cosmética de alta absorción con atención médico-estética profesional en consultorios privados para transformar la salud y vitalidad de tu piel.</p>
       </div>
 
       <div class="gallery-grid">
         <!-- PILAR 1 -->
         <div class="gallery-item large">
           <div class="image-wrapper">
-            <img src="/images/biological_profile.png" alt="Mapeo Biológico y Alergias" />
+            <img src="/images/serum_active_formula.png" alt="Ingredientes Activos de Alta Concentración" />
             <div class="item-overlay">
               <span class="pillar-badge">PILAR 01</span>
-              <h3>Mapeo de Perfil Biológico & Alergias</h3>
-              <p>Levantamiento técnico de intolerancias a la lactosa, alergias al gluten, diabetes, hipertensión y vegetarianismo. Matriz de seguridad sin contaminación cruzada y blindaje para RRHH.</p>
+              <h3>Ingredientes Activos de Alta Concentración</h3>
+              <p>Formulación cosmética avanzada que penetra hasta las capas más profundas de la piel, impulsando la regeneración celular, atenuando arrugas persistentes y reduciendo manchas por hiperpigmentación.</p>
             </div>
           </div>
         </div>
@@ -92,11 +93,11 @@
         <!-- PILAR 2 -->
         <div class="gallery-item">
           <div class="image-wrapper">
-            <img src="/images/adaptive_buffet.png" alt="Menú Buffet 4 Tiempos" />
+            <img src="/images/serum_hero_bg.png" alt="Textura Ligera & Rápida Absorción" />
             <div class="item-overlay">
               <span class="pillar-badge">PILAR 02</span>
-              <h3>Menú Buffet Adaptativo 4 Tiempos</h3>
-              <p>Sopa, segundo plato, jugo natural y postre servidos estilo buffet en instalaciones con sazón casera real, permitiendo a cada colaborador armar su plato.</p>
+              <h3>Textura Ligera & Rápida Absorción</h3>
+              <p>Suero facial biocompatible que se asimila al instante sin dejar sensación grasosa, restaurando la barrera cutánea y brindando una hidratación sostenida y resplandor natural.</p>
             </div>
           </div>
         </div>
@@ -104,22 +105,22 @@
         <!-- PILAR 3 -->
         <div class="gallery-item wide">
           <div class="image-wrapper">
-            <img src="/images/thermal_logistics.png" alt="Logística Térmica & Desperdicio Cero" />
+            <img src="/images/serum_dermo_clinic.png" alt="Consultas y Tratamientos Médico-Estéticos" />
             <div class="item-overlay">
               <span class="pillar-badge">PILAR 03</span>
-              <h3>Logística Térmica & Control Desperdicio Cero</h3>
-              <p>Cadena de control de temperatura sostenida que preserva frescura, reduce el desperdicio de alimentos hasta un 35% y erradica bajas vespertinas de productividad.</p>
+              <h3>Consultas y Tratamientos Médico-Estéticos</h3>
+              <p>Atención integral en consultorio privado por profesionales médica y estéticamente capacitados. Protocolos personalizados de cuidado facial, masajes estéticos y dermatología cosmetológica.</p>
             </div>
           </div>
         </div>
 
         <!-- AUDITED CASE BANNER -->
         <div class="case-card-banner">
-          <div class="case-badge">CASO REAL AUDITADO &bull; PLANTA DE 80+ COLABORADORES</div>
+          <div class="case-badge">RESULTADOS DERMATOLÓGICOS COMPROBADOS &bull; EFECTIVIDAD CLÍNICA</div>
           <blockquote class="case-quote">
-            "Pasamos de la improvisación a la ejecución perfecta. La satisfacción interna subió al <strong>98% en la primera auditoría</strong> y el ausentismo vespertino por malestar estomacal se redujo a <strong>cero</strong>. Comida masiva con criterio científico y sazón de hogar."
+            "La sinergia de nuestra formulación en suero con la atención en consultorio privado permite una <strong>penetración profunda de activos</strong>, reduciendo arrugas de expresión y manchas dermo-epidérmicas mientras restaura el <strong>100% del nivel hídrico cutáneo</strong>."
           </blockquote>
-          <div class="case-author">&mdash; Director de Operaciones y Talento Humano</div>
+          <div class="case-author">&mdash; SERUMDERM S.A.S. &bull; Especialistas en Medicina Estética y Cuidado Personal</div>
         </div>
       </div>
     </section>
@@ -129,75 +130,89 @@
       <div class="footer-grid">
         <!-- BRANDING & CONTACTO -->
         <div class="footer-col brand-col">
-          <h2 class="footer-logo">EAT <small>CORPORATIVO</small></h2>
-          <p class="brand-desc">Ingeniería de Bienestar Alimentario Empresarial en Ecuador.</p>
+          <h2 class="footer-logo">SERUM <small>DERM S.A.S.</small></h2>
+          <p class="brand-desc">Alta cosmética en sueros concentrados y medicina estética especializada en Ecuador.</p>
           <div class="contact-card">
-            <p><strong>Correo Oficial:</strong> <span class="contact-val">jldiaz@outlook.com</span></p>
-            <p><strong>Teléfono Fijo:</strong> <span class="contact-val">042552918</span></p>
-            <p><strong>Celular / WhatsApp:</strong> <span class="contact-val">0996892127</span></p>
+            <p><strong>Teléfono de Contacto:</strong> <span class="contact-val">095 961 7852</span></p>
+            <p><strong>Estado del RUC:</strong> <span class="contact-val active-status">ABIERTO</span></p>
+            <p><strong>Nº Establecimiento:</strong> <span class="contact-val">2</span></p>
+            <p><strong>Inicio Actividades:</strong> <span class="contact-val">27/08/2025</span></p>
           </div>
-          <p class="copyright">&copy; 2026 JOSÉ LUIS DÍAZ VILLA. Todos los derechos reservados.</p>
+          <p class="copyright">&copy; 2026 SERUMDERM S.A.S. Todos los derechos reservados.</p>
         </div>
 
         <!-- RESUMEN TRIBUTARIO SRI -->
         <div class="footer-col legal-data">
-          <h4>Ficha Tributaria y Registro SRI</h4>
+          <h4>Datos Generales y del Contribuyente (RUC)</h4>
           <div class="data-grid">
             <div class="data-item">
-              <span class="label">Propietario / Razón</span>
-              <span class="value font-bold">JOSÉ LUIS DÍAZ VILLA</span>
-            </div>
-            <div class="data-item">
-              <span class="label">Cédula / Licencia</span>
-              <span class="value font-mono">0916037955</span>
+              <span class="label">Razón Social</span>
+              <span class="value font-bold">SERUMDERM S.A.S.</span>
             </div>
             <div class="data-item">
               <span class="label">Número de RUC</span>
-              <span class="value font-mono text-emerald">0916037955001</span>
+              <span class="value font-mono text-emerald">0993390456001</span>
             </div>
             <div class="data-item">
-              <span class="label">Régimen SRI</span>
-              <span class="value">RIMPE - Negocio Popular</span>
+              <span class="label">Estado RUC</span>
+              <span class="value font-bold text-emerald">ABIERTO</span>
             </div>
             <div class="data-item">
-              <span class="label">Obligado Contabilidad</span>
-              <span class="value">NO</span>
+              <span class="label">Establecimiento Nº</span>
+              <span class="value font-mono">2</span>
             </div>
             <div class="data-item">
-              <span class="label">Inicio Actividades</span>
-              <span class="value">06 / 02 / 2007</span>
+              <span class="label">Inicio de Actividades</span>
+              <span class="value">27 / 08 / 2025</span>
             </div>
-            <div class="data-item span-2">
-              <span class="label">Actividad SRI Principal</span>
-              <span class="value">Elaboración de otras comidas preparadas y servicios de alimentación empresarial</span>
+            <div class="data-item">
+              <span class="label">Teléfono de Contacto</span>
+              <span class="value font-mono">095 961 7852</span>
             </div>
-            <div class="data-item span-2">
-              <span class="label">Código Certificado RUC</span>
-              <span class="value font-mono">RCR1783459539874208 (Emisión 07/Jul/2026 - 16:25)</span>
+
+            <!-- ACTIVIDADES ECONÓMICAS -->
+            <div class="data-item span-2 section-sub">
+              <span class="label">Actividades Económicas Registradas</span>
+              <div class="activity-box">
+                <p><strong>Q86200101:</strong> Consulta y tratamiento por médicos generales y especialistas en consultorios privados.</p>
+                <p><strong>S960200:</strong> Actividades de cuidado personal y estética (corte, peinado, masajes faciales, manicura, pedicura, maquillaje, etc.).</p>
+              </div>
+            </div>
+
+            <!-- DATOS DEL REPRESENTANTE -->
+            <div class="data-item span-2 section-sub">
+              <span class="label">Datos del Representante / Identificación</span>
+              <div class="rep-box">
+                <p><strong>Nombre:</strong> Nataly Domenica Pérez Alarcón</p>
+                <p><strong>Cédula / ID:</strong> <span class="font-mono">0922482872</span> | <strong>Nacionalidad:</strong> Ecuatoriana</p>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- UBICACIÓN & TIENDA -->
+        <!-- UBICACIÓN & ESTABLECIMIENTO -->
         <div class="footer-col address-col">
-          <h4>Domicilio Tributario</h4>
+          <h4>Ubicación del Establecimiento</h4>
           <div class="address-card">
-            <p><strong>Ubicación:</strong> Guayas / Guayaquil / Tarqui</p>
-            <p>Barrio Kennedy Norte, Av. Francisco de Orellana N.º 001 e Intersección Justino Cornejo. Edificio World Trade Center, Bloque CC Milenium Gallery, Local 103, Piso 1, Manzana 111.</p>
-            <p class="ref-text"><strong>Referencia:</strong> Junto al edificio del SRI, diagonal al Ministerio del Litoral.</p>
+            <p><strong>Provincia / Cantón / Parroquia:</strong></p>
+            <p class="highlight-loc">Guayas / Daule / La Aurora (Satélite)</p>
+            <p><strong>Dirección:</strong> Av. León Febres Cordero S/N</p>
+            <p><strong>Conjunto / Edificio:</strong> Ciudad Millenium, Edificio Platinum II, Piso 9, Oficina 915</p>
+            <p class="ref-text"><strong>Referencia:</strong> Diagonal al C.C. El Dorado</p>
           </div>
           <div class="tax-badges">
-            <span class="badge active">RUC Activo</span>
-            <span class="badge">RIMPE</span>
-            <span class="badge">E-Commerce & Físico</span>
-            <span class="badge">Licencia Cat. B</span>
+            <span class="badge active">RUC: 0993390456001</span>
+            <span class="badge active">Estado: ABIERTO</span>
+            <span class="badge">Establecimiento #2</span>
+            <span class="badge">Consultorio Privado</span>
+            <span class="badge">Cuidado Personal & Estética</span>
           </div>
         </div>
       </div>
 
       <div class="footer-bottom">
         <p class="developer-credit">
-          Sistema Informativo EAT &bull; Desarrollado por <a href="https://github.com/MrKanx" target="_blank" rel="noopener noreferrer">Kankox</a>
+          Plataforma Informativa SERUMDERM S.A.S. &bull; Desarrollado por <a href="https://github.com/MrKanx" target="_blank" rel="noopener noreferrer">Kankox</a>
         </p>
       </div>
     </footer>
@@ -210,19 +225,20 @@
 $font-display: 'Outfit', sans-serif;
 $font-body: 'Inter', sans-serif;
 
-// Modern Fresh Gastronomy Palette
-$color-bg: #090d16; // Deep obsidian slate
+// Modern Dermo-Cosmetic Palette
+$color-bg: #090d16; // Obsidian slate
 $color-surface: #111726; // Dark navy surface
 $color-card: #182033; // Deep navy card
 $color-text: #f8fafc; // Off-white text
 $color-muted: #94a3b8; // Muted slate
 
-// Accents
-$color-emerald: #10b981; // Fresh emerald green
-$color-emerald-light: #34d399;
-$color-gold: #f59e0b; // Vibrant amber gold
+// Dermo-Cosmetic Accents (Rose Gold, Amber & Emerald Glow)
+$color-rose: #f43f5e;
+$color-rose-light: #fb7185;
+$color-gold: #f59e0b;
 $color-gold-light: #fbbf24;
-$color-cyan: #06b6d4; // Electric cyan
+$color-emerald: #10b981;
+$color-emerald-light: #34d399;
 
 .smooth-scroll-wrapper {
   background-color: $color-bg;
@@ -278,7 +294,7 @@ $color-cyan: #06b6d4; // Electric cyan
         font-family: $font-display;
         font-weight: 900;
         font-size: 1.8rem;
-        background: linear-gradient(135deg, $color-emerald, $color-gold);
+        background: linear-gradient(135deg, $color-gold-light, $color-rose-light);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
       }
@@ -288,17 +304,17 @@ $color-cyan: #06b6d4; // Electric cyan
         font-weight: 800;
         font-size: 0.8rem;
         letter-spacing: 0.15em;
-        color: rgba(255, 255, 255, 0.8);
+        color: rgba(255, 255, 255, 0.85);
         background: rgba(255, 255, 255, 0.08);
         padding: 0.2rem 0.6rem;
         border-radius: 4px;
-        border: 1px solid rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.12);
       }
     }
 
     .btn-contact {
-      border: 1px solid rgba($color-emerald, 0.4);
-      background: rgba($color-emerald, 0.1);
+      border: 1px solid rgba($color-gold, 0.4);
+      background: rgba($color-gold, 0.1);
       padding: 0.75rem 1.6rem;
       border-radius: 50px;
       color: #fff;
@@ -309,10 +325,10 @@ $color-cyan: #06b6d4; // Electric cyan
       backdrop-filter: blur(8px);
 
       &:hover {
-        background: $color-emerald;
+        background: $color-gold;
         color: #000;
-        border-color: $color-emerald;
-        box-shadow: 0 0 20px rgba($color-emerald, 0.4);
+        border-color: $color-gold;
+        box-shadow: 0 0 20px rgba($color-gold, 0.4);
       }
     }
   }
@@ -330,7 +346,7 @@ $color-cyan: #06b6d4; // Electric cyan
       gap: 0.6rem;
       background: rgba($color-gold, 0.12);
       border: 1px solid rgba($color-gold, 0.3);
-      color: $color-gold;
+      color: $color-gold-light;
       padding: 0.4rem 1.1rem;
       border-radius: 50px;
       font-size: 0.8rem;
@@ -341,9 +357,9 @@ $color-cyan: #06b6d4; // Electric cyan
       .pulse-dot {
         width: 8px;
         height: 8px;
-        background: $color-gold;
+        background: $color-gold-light;
         border-radius: 50%;
-        box-shadow: 0 0 10px $color-gold;
+        box-shadow: 0 0 10px $color-gold-light;
       }
     }
 
@@ -362,7 +378,7 @@ $color-cyan: #06b6d4; // Electric cyan
         overflow: visible;
 
         .gradient-text {
-          background: linear-gradient(135deg, $color-emerald-light 0%, $color-emerald 40%, $color-gold 100%);
+          background: linear-gradient(135deg, $color-gold-light 0%, $color-rose-light 50%, $color-emerald-light 100%);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
         }
@@ -396,7 +412,7 @@ $color-cyan: #06b6d4; // Electric cyan
           font-family: $font-display;
           font-size: 1.6rem;
           font-weight: 800;
-          color: $color-emerald-light;
+          color: $color-gold-light;
           line-height: 1;
         }
         .kpi-txt {
@@ -455,8 +471,8 @@ $color-cyan: #06b6d4; // Electric cyan
 .marquee-container {
   padding: 1.5rem 0;
   background: #070a12;
-  border-top: 1px solid rgba($color-emerald, 0.2);
-  border-bottom: 1px solid rgba($color-emerald, 0.2);
+  border-top: 1px solid rgba($color-gold, 0.2);
+  border-bottom: 1px solid rgba($color-gold, 0.2);
   color: #fff;
   overflow: hidden;
   white-space: nowrap;
@@ -472,14 +488,14 @@ $color-cyan: #06b6d4; // Electric cyan
       padding-right: 2rem;
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      background: linear-gradient(90deg, $color-emerald-light, $color-gold);
+      background: linear-gradient(90deg, $color-gold-light, $color-rose-light, $color-emerald-light);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
   }
 }
 
-/* GALLERY / PROPUESTA EAT */
+/* GALLERY / PROPUESTA SERUM */
 .gallery {
   padding: 7vw 4rem;
 
@@ -495,7 +511,7 @@ $color-cyan: #06b6d4; // Electric cyan
       font-size: 0.8rem;
       font-weight: 800;
       letter-spacing: 0.15em;
-      color: $color-emerald;
+      color: $color-gold-light;
       display: block;
       margin-bottom: 0.5rem;
     }
@@ -508,7 +524,7 @@ $color-cyan: #06b6d4; // Electric cyan
       margin: 0;
 
       .gradient-text {
-        color: $color-gold;
+        color: $color-rose-light;
       }
     }
 
@@ -574,7 +590,7 @@ $color-cyan: #06b6d4; // Electric cyan
             font-size: 0.75rem;
             font-weight: 800;
             letter-spacing: 0.12em;
-            color: $color-gold;
+            color: $color-gold-light;
             margin-bottom: 0.4rem;
           }
 
@@ -595,7 +611,7 @@ $color-cyan: #06b6d4; // Electric cyan
       }
 
       &:hover {
-        border-color: rgba($color-emerald, 0.4);
+        border-color: rgba($color-gold, 0.4);
         box-shadow: 0 15px 35px rgba(0,0,0,0.6);
 
         .image-wrapper img {
@@ -608,7 +624,7 @@ $color-cyan: #06b6d4; // Electric cyan
       grid-column: span 12;
       margin-top: 2rem;
       background: linear-gradient(135deg, rgba($color-surface, 0.9) 0%, rgba($color-card, 0.9) 100%);
-      border: 1px solid rgba($color-emerald, 0.3);
+      border: 1px solid rgba($color-gold, 0.3);
       border-radius: 20px;
       padding: 3rem;
       position: relative;
@@ -630,7 +646,7 @@ $color-cyan: #06b6d4; // Electric cyan
         font-style: italic;
 
         strong {
-          color: $color-gold;
+          color: $color-gold-light;
         }
       }
 
@@ -652,7 +668,7 @@ $color-cyan: #06b6d4; // Electric cyan
 
   .footer-grid {
     display: grid;
-    grid-template-columns: 1.2fr 1.6fr 1.2fr;
+    grid-template-columns: 1.2fr 1.8fr 1.2fr;
     gap: 3.5rem;
 
     .footer-col {
@@ -671,7 +687,7 @@ $color-cyan: #06b6d4; // Electric cyan
         font-size: 2rem;
         font-weight: 900;
         margin: 0 0 0.5rem;
-        background: linear-gradient(90deg, $color-emerald-light, $color-gold);
+        background: linear-gradient(90deg, $color-gold-light, $color-rose-light);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
 
@@ -708,14 +724,20 @@ $color-cyan: #06b6d4; // Electric cyan
         }
 
         .contact-val {
-          color: $color-emerald-light;
+          color: $color-gold-light;
           font-weight: 700;
           padding: 0.2rem 0.5rem;
           border-radius: 6px;
-          background: rgba($color-emerald, 0.08);
-          border: 1px solid rgba($color-emerald, 0.15);
+          background: rgba($color-gold, 0.08);
+          border: 1px solid rgba($color-gold, 0.15);
           cursor: default;
           user-select: text;
+
+          &.active-status {
+            color: $color-emerald-light;
+            background: rgba($color-emerald, 0.1);
+            border-color: rgba($color-emerald, 0.3);
+          }
         }
       }
 
@@ -740,12 +762,19 @@ $color-cyan: #06b6d4; // Electric cyan
             grid-column: span 2;
           }
 
+          &.section-sub {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 0.85rem;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+          }
+
           .label {
             font-size: 0.7rem;
             text-transform: uppercase;
             letter-spacing: 0.05em;
             color: $color-muted;
-            margin-bottom: 0.2rem;
+            margin-bottom: 0.3rem;
           }
 
           .value {
@@ -764,6 +793,21 @@ $color-cyan: #06b6d4; // Electric cyan
             &.text-emerald {
               color: $color-emerald-light;
               font-weight: 700;
+            }
+          }
+
+          .activity-box, .rep-box {
+            font-size: 0.85rem;
+            color: #cbd5e1;
+            line-height: 1.5;
+
+            p {
+              margin: 0 0 0.4rem;
+              &:last-child { margin-bottom: 0; }
+            }
+
+            strong {
+              color: $color-gold-light;
             }
           }
         }
@@ -785,8 +829,14 @@ $color-cyan: #06b6d4; // Electric cyan
           &:last-child { margin-bottom: 0; }
         }
 
+        .highlight-loc {
+          color: #fff;
+          font-weight: 700;
+          font-size: 0.92rem;
+        }
+
         .ref-text {
-          color: $color-gold;
+          color: $color-gold-light;
           font-weight: 500;
         }
       }
