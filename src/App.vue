@@ -237,7 +237,7 @@
 
             <div class="verif-item">
               <span class="verif-label">Teléfono de Contacto Oficial</span>
-              <span class="verif-val font-mono">+593 90 789 7664</span>
+              <span class="verif-val font-mono">+593 90 789 7664 / +593 99 233 2963</span>
             </div>
 
             <div class="verif-item">
